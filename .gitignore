@@ -1,0 +1,9 @@
+FrontEnd/node_modules/
+FrontEnd/dist/
+FrontEnd/.sites-runtime/
+Backend/vendor/
+DataBase/*.db
+DataBase/*.db-*
+.env
+.DS_Store
+__pycache__/
