@@ -53,3 +53,58 @@ CREATE TABLE IF NOT EXISTS images (
   url TEXT NOT NULL DEFAULT '',
   position INTEGER NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS users (
+  id BIGSERIAL PRIMARY KEY,
+  name TEXT NOT NULL,
+  email TEXT NOT NULL UNIQUE,
+  password_hash TEXT NOT NULL,
+  role TEXT NOT NULL DEFAULT 'user' CHECK (role IN ('user', 'admin')),
+  created_at BIGINT NOT NULL
+);
+
+CREATE UNIQUE INDEX IF NOT EXISTS users_email_lower ON users (LOWER(email));
+
+CREATE TABLE IF NOT EXISTS sessions (
+  token_hash TEXT PRIMARY KEY,
+  user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  expires_at BIGINT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS favorites (
+  user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  breed_id TEXT NOT NULL REFERENCES breeds(id) ON DELETE CASCADE,
+  PRIMARY KEY (user_id, breed_id)
+);
+
+CREATE TABLE IF NOT EXISTS history (
+  user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  breed_id TEXT NOT NULL REFERENCES breeds(id) ON DELETE CASCADE,
+  viewed_at BIGINT NOT NULL,
+  PRIMARY KEY (user_id, breed_id)
+);
+
+CREATE TABLE IF NOT EXISTS collections (
+  id BIGSERIAL PRIMARY KEY,
+  user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  name TEXT NOT NULL,
+  UNIQUE (user_id, name)
+);
+
+CREATE TABLE IF NOT EXISTS collection_breeds (
+  collection_id BIGINT NOT NULL REFERENCES collections(id) ON DELETE CASCADE,
+  breed_id TEXT NOT NULL REFERENCES breeds(id) ON DELETE CASCADE,
+  PRIMARY KEY (collection_id, breed_id)
+);
+
+CREATE TABLE IF NOT EXISTS quiz_scores (
+  id BIGSERIAL PRIMARY KEY,
+  user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  score INTEGER NOT NULL,
+  total INTEGER NOT NULL,
+  created_at BIGINT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS breeds_country ON breeds(country_code);
+CREATE INDEX IF NOT EXISTS sessions_expiry ON sessions(expires_at);
+CREATE INDEX IF NOT EXISTS history_recent ON history(user_id, viewed_at DESC);
