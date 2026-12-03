@@ -1,0 +1,1393 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "region": "North America",
+      "lat": 39.0,
+      "lng": -98.0,
+      "description": "From the working cats of New England to breeds developed in California, explore a varied American collection."
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "region": "Europe",
+      "lat": 54.0,
+      "lng": -2.0,
+      "description": "Discover sturdy British Shorthairs and the distinctive Devon Rex, shaped by different chapters of British cat fancy."
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "region": "Asia",
+      "lat": 32.0,
+      "lng": 53.0,
+      "description": "Historical Persia is associated with the longhaired cats behind the Persian name; the modern breed was extensively developed abroad."
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye",
+      "region": "Asia",
+      "lat": 39.0,
+      "lng": 35.0,
+      "description": "Meet the silky Turkish Angora and the powerful Turkish Van, two distinct breeds connected with Anatolia."
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "region": "Asia",
+      "lat": 15.0,
+      "lng": 101.0,
+      "description": "Formerly Siam, Thailand is the traditional homeland of the Siamese and the silver-blue Korat."
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "region": "Europe",
+      "lat": 59.0,
+      "lng": 70.0,
+      "description": "This collection connects Russia with the forest-adapted Siberian and the plush-coated Russian Blue."
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "region": "Europe",
+      "lat": 63.0,
+      "lng": 10.0,
+      "description": "The Norwegian Forest Cat reflects a long association with northern forests and cold-weather coats."
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "region": "Europe",
+      "lat": 46.0,
+      "lng": 2.0,
+      "description": "Explore the blue-coated Chartreux and the documented French development of the Birman."
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar",
+      "region": "Asia",
+      "lat": 21.0,
+      "lng": 96.0,
+      "description": "Myanmar, historically Burma, is part of the Burmese cat origin story; modern lines were also developed in the United States and Britain."
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "region": "Africa",
+      "lat": 27.0,
+      "lng": 30.0,
+      "description": "The spotted Egyptian Mau carries a strong Egyptian association, with modern breed development extending beyond its historical homeland."
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "region": "Asia",
+      "lat": 36.0,
+      "lng": 138.0,
+      "description": "Discover the expressive Japanese Bobtail, recognizable for its short, individual pom-pom tail."
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "region": "Asia",
+      "lat": 1.35,
+      "lng": 103.82,
+      "description": "The Singapura is linked by name and breed tradition to Singapore; the modern breed was established in the United States and its early origin story is disputed."
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "region": "North America",
+      "lat": 57.0,
+      "lng": -106.0,
+      "description": "Canada is associated with the early hairless cats that contributed to the modern Sphynx."
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "region": "Oceania",
+      "lat": -25.0,
+      "lng": 134.0,
+      "description": "The Australian Mist was deliberately developed in Australia as a sociable companion with a softly patterned coat."
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "region": "Europe",
+      "lat": 39.0,
+      "lng": 22.0,
+      "description": "The Aegean entry explores a regional island-cat population associated with the Cyclades rather than a universally recognized pedigree breed."
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "region": "Europe",
+      "lat": 35.0,
+      "lng": 33.0,
+      "description": "Cyprus has a long history of human-cat coexistence. Its local cat population should be distinguished from the pedigreed Aphrodite breed."
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "region": "Asia",
+      "lat": 24.0,
+      "lng": 54.0,
+      "description": "The UAE is used as a map anchor for the Arabian Mau, whose regional roots extend across the Arabian Peninsula."
+    }
+  ],
+  "breeds": [
+    {
+      "id": "maine-coon",
+      "name": "Maine Coon",
+      "countryCode": "US",
+      "classification": "Native",
+      "size": "Large",
+      "coat": "Long",
+      "colors": [
+        "Brown",
+        "Silver",
+        "Red",
+        "Black",
+        "White"
+      ],
+      "temperament": [
+        "Gentle",
+        "Sociable",
+        "Playful"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 15,
+      "weightMin": 5.4,
+      "weightMax": 10,
+      "energy": 3,
+      "affection": 5,
+      "grooming": 4,
+      "summary": "A big-hearted companion with tufted ears, a flowing tail, and a rugged, weather-ready coat.",
+      "history": "Established in New England, the Maine Coon developed from working cats adapted to a demanding climate. Its exact ancestral mixture is uncertain; popular seafaring origin tales are legends rather than established history. Modern breeders preserve its substantial build and easygoing character.",
+      "care": "Comb thoroughly several times a week, especially behind the ears and around the legs. Provide sturdy climbing furniture and daily interactive play.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/maine-coon/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/maine-coon.jpg",
+          "alt": "Maine Coon photograph",
+          "credit": "CupcakePerson13 · CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Maine_coon_cat.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "CupcakePerson13",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Maine_coon_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Maine coon cat.jpg"
+        },
+        {
+          "src": "/assets/cats/maine-coon-1.jpg",
+          "alt": "Maine Coon photograph",
+          "credit": "Nickolas Titkov from Moscow, Russian Federation · CC BY-SA 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:MCO_Murmurcat_Lukas_Hofer_(13997450237).jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Nickolas Titkov from Moscow, Russian Federation",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/MCO_Murmurcat_Lukas_Hofer_%2813997450237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "MCO Murmurcat Lukas Hofer (13997450237).jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "persian",
+      "name": "Persian",
+      "countryCode": "IR",
+      "classification": "Selectively developed",
+      "size": "Medium",
+      "coat": "Long",
+      "colors": [
+        "White",
+        "Cream",
+        "Blue",
+        "Black",
+        "Silver"
+      ],
+      "temperament": [
+        "Calm",
+        "Gentle",
+        "Affectionate"
+      ],
+      "lifespanMin": 8,
+      "lifespanMax": 11,
+      "weightMin": 3.2,
+      "weightMax": 5.5,
+      "energy": 2,
+      "affection": 4,
+      "grooming": 5,
+      "summary": "A quiet, expressive longhair with a rounded face and an unmistakably luxurious coat.",
+      "history": "The Persian name recalls historical Persia, but the modern pedigree breed took shape in European cat fancy. Longhaired cats featured in early British shows, and generations of selection changed the face, body, and coat. A single map pin cannot capture that full history.",
+      "care": "Comb the dense coat every day and keep the eye area clean using veterinary advice. Offer gentle play and comfortable indoor spaces.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/persian/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/persian.jpg",
+          "alt": "Persian cat photograph",
+          "credit": "Ramair350 · Public domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Tortishell_Persian_Cat.jpg",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "author": "Ramair350",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tortishell_Persian_Cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Tortishell Persian Cat.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "siamese",
+      "name": "Siamese",
+      "countryCode": "TH",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Seal point",
+        "Chocolate point",
+        "Blue point",
+        "Lilac point"
+      ],
+      "temperament": [
+        "Vocal",
+        "Sociable",
+        "Playful"
+      ],
+      "lifespanMin": 10,
+      "lifespanMax": 20,
+      "weightMin": 2.3,
+      "weightMax": 5.4,
+      "energy": 5,
+      "affection": 5,
+      "grooming": 1,
+      "summary": "Blue eyes, contrasting color points, and a famously conversational personality.",
+      "history": "The Siamese is associated with Siam, now Thailand, and was exhibited in Britain in the nineteenth century. Modern breeding emphasized a slender body and long lines. The traditional Thai type is separately recognized by some registries.",
+      "care": "Keep the short coat tidy with gentle weekly brushing. Offer climbing opportunities, food puzzles, and plenty of daily companionship.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/siamese/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/siamese.jpg",
+          "alt": "Siamese cat photograph",
+          "credit": "Meekahoo · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Meekahoo",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Siamese_cat_Vaillante.JPG"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "british-shorthair",
+      "name": "British Shorthair",
+      "countryCode": "GB",
+      "classification": "Selectively developed",
+      "size": "Large",
+      "coat": "Short",
+      "colors": [
+        "Blue",
+        "Black",
+        "White",
+        "Cream",
+        "Silver"
+      ],
+      "temperament": [
+        "Calm",
+        "Independent",
+        "Gentle"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 20,
+      "weightMin": 3.6,
+      "weightMax": 7.3,
+      "energy": 2,
+      "affection": 4,
+      "grooming": 2,
+      "summary": "Plush-coated and round-faced, this composed companion is often happiest close beside you.",
+      "history": "The British Shorthair developed from Britain's domestic cats and became a recognized show type during the growth of nineteenth-century cat fancy. Later breeding programs helped preserve and refine its sturdy build. Blue is familiar, but the breed has many colors.",
+      "care": "Comb weekly and more often during seasonal shedding. Encourage short play sessions and ask your veterinarian to assess body condition.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/british-shorthair/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/british-shorthair.jpg",
+          "alt": "British Shorthair photograph",
+          "credit": "Alexas_Fotos · CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:British_shorthair_cat-3113513.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Alexas_Fotos",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/British_shorthair_cat-3113513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "British shorthair cat-3113513.jpg"
+        },
+        {
+          "src": "/assets/cats/british-shorthair-1.jpg",
+          "alt": "British Shorthair photograph",
+          "credit": "Nicole-Koehler · Public domain",
+          "url": "https://commons.wikimedia.org/wiki/File:British-shorthair.png",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "author": "Nicole-Koehler",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/British-shorthair.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "British-shorthair.png"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "ragdoll",
+      "name": "Ragdoll",
+      "countryCode": "US",
+      "classification": "Selectively developed",
+      "size": "Large",
+      "coat": "Long",
+      "colors": [
+        "Seal point",
+        "Blue point",
+        "Chocolate point",
+        "Lilac point"
+      ],
+      "temperament": [
+        "Gentle",
+        "Affectionate",
+        "Sociable"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 17,
+      "weightMin": 4.5,
+      "weightMax": 9.1,
+      "energy": 2,
+      "affection": 5,
+      "grooming": 3,
+      "summary": "A blue-eyed, silky-coated companion known for a relaxed and people-oriented nature.",
+      "history": "Ann Baker began developing the Ragdoll in California during the 1960s. The breed is known for its substantial body, pointed colors, and several white-marking patterns. Individual cats differ: the name is not a promise that every cat enjoys being picked up.",
+      "care": "Comb several times a week, including under the legs. Provide interactive play, stable climbing surfaces, and considerate handling.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/ragdoll/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/ragdoll.jpg",
+          "alt": "Ragdoll photograph",
+          "credit": "Simone Johnsson · CC BY-SA 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Simone Johnsson",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ragdoll_from_Gatil_Ragbelas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Ragdoll_from_Gatil_Ragbelas.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "bengal",
+      "name": "Bengal",
+      "countryCode": "US",
+      "classification": "Selectively developed",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Brown",
+        "Silver",
+        "Snow"
+      ],
+      "temperament": [
+        "Energetic",
+        "Curious",
+        "Playful"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 20,
+      "weightMin": 2.7,
+      "weightMax": 6.8,
+      "energy": 5,
+      "affection": 4,
+      "grooming": 1,
+      "summary": "An athletic explorer whose patterned coat can show striking rosettes or flowing marbling.",
+      "history": "The modern Bengal was developed through breeding programs involving domestic cats and Asian leopard cat ancestry. Established pet lines are bred Bengal to Bengal. Its map marker refers to modern breed development, not the geographic range of its wild ancestor.",
+      "care": "Offer daily active play, vertical space, and puzzle feeders. Brush the short coat gently and provide outlets for climbing and exploration.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/bengal/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/bengal.jpg",
+          "alt": "Bengal cat photograph",
+          "credit": "Cybje · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:A_Bengal_cat.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Cybje",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/A_Bengal_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "A Bengal cat.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "turkish-angora",
+      "name": "Turkish Angora",
+      "countryCode": "TR",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Medium",
+      "colors": [
+        "White",
+        "Black",
+        "Blue",
+        "Red"
+      ],
+      "temperament": [
+        "Playful",
+        "Curious",
+        "Sociable"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 20,
+      "weightMin": 2.3,
+      "weightMax": 4.5,
+      "energy": 5,
+      "affection": 4,
+      "grooming": 2,
+      "summary": "A graceful, silky-coated athlete with a lively interest in everything around it.",
+      "history": "This breed is connected with Ankara, historically Angora, in Türkiye. Conservation and breeding programs helped preserve it. White cats are especially well known, but modern registries also accept many other colors.",
+      "care": "Comb the silky coat regularly and provide tall perches and interactive games. Allow daily social contact and reward-based learning.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/turkish-angora/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/turkish-angora.jpg",
+          "alt": "Turkish Angora photograph",
+          "credit": "Pablo1964 at Dutch Wikipedia · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Turkse_angora.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Pablo1964 at Dutch Wikipedia",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Turkse_angora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Turkse angora.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "turkish-van",
+      "name": "Turkish Van",
+      "countryCode": "TR",
+      "classification": "Native",
+      "size": "Large",
+      "coat": "Medium",
+      "colors": [
+        "White",
+        "Red and white",
+        "Cream and white",
+        "Black and white"
+      ],
+      "temperament": [
+        "Energetic",
+        "Curious",
+        "Playful"
+      ],
+      "lifespanMin": 13,
+      "lifespanMax": 17,
+      "weightMin": 3.6,
+      "weightMax": 9.0,
+      "energy": 5,
+      "affection": 4,
+      "grooming": 3,
+      "summary": "A powerful, semi-longhaired cat often recognized by color concentrated on the head and tail.",
+      "history": "The Turkish Van is associated with the Lake Van region. Modern pedigree lines were also developed in Britain from imported cats. The distinctive van pattern is not itself proof that an individual cat belongs to this breed.",
+      "care": "Comb regularly, adjusting for seasonal coat changes. Provide strong climbing furniture and plenty of play; supervise any access to water.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/turkish-van/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/turkish-van.jpg",
+          "alt": "Turkish Van photograph",
+          "credit": "Photo (c)2007 Helen Filatova · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Turkish_Van.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Photo (c)2007 Helen Filatova",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Turkish_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Turkish Van.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "korat",
+      "name": "Korat",
+      "countryCode": "TH",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Blue"
+      ],
+      "temperament": [
+        "Loyal",
+        "Playful",
+        "Affectionate"
+      ],
+      "lifespanMin": 15,
+      "lifespanMax": 20,
+      "weightMin": 2.7,
+      "weightMax": 4.5,
+      "energy": 4,
+      "affection": 5,
+      "grooming": 1,
+      "summary": "A silver-blue Thai companion with a heart-shaped face and luminous green eyes.",
+      "history": "The Korat has a long cultural association with Thailand and traditions of good fortune. Its breed standard preserves a silver-blue coat and characteristic head shape. It is distinct from other blue-coated breeds such as the Russian Blue and Chartreux.",
+      "care": "Use gentle weekly grooming and offer daily companionship. Food puzzles and interactive games suit an attentive, curious cat.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/korat/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/korat.jpg",
+          "alt": "Korat photograph",
+          "credit": "Goele · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Korat.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Goele",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Korat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Korat.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "siberian",
+      "name": "Siberian",
+      "countryCode": "RU",
+      "classification": "Native",
+      "size": "Large",
+      "coat": "Long",
+      "colors": [
+        "Brown",
+        "Silver",
+        "White",
+        "Black",
+        "Colorpoint"
+      ],
+      "temperament": [
+        "Playful",
+        "Affectionate",
+        "Curious"
+      ],
+      "lifespanMin": 11,
+      "lifespanMax": 18,
+      "weightMin": 3.5,
+      "weightMax": 8.0,
+      "energy": 4,
+      "affection": 4,
+      "grooming": 4,
+      "summary": "A strong forest cat with a seasonally changing triple coat and a soft expression.",
+      "history": "The Siberian comes from Russian domestic forest-cat populations. Formal records and breed standards developed as organized cat fancy expanded in Russia during the late twentieth century. The breed matures slowly and retains a substantial, rounded build.",
+      "care": "Comb the dense coat regularly, increasing grooming during shedding. Provide climbing space and active play. No cat breed is guaranteed to be allergy-free.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/siberian/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/siberian.jpg",
+          "alt": "Siberian cat photograph",
+          "credit": "Green Yoshi · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Siberian_Forest_Cat_in_Sweden.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Green Yoshi",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Siberian_Forest_Cat_in_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Siberian Forest Cat in Sweden.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "russian-blue",
+      "name": "Russian Blue",
+      "countryCode": "RU",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Blue"
+      ],
+      "temperament": [
+        "Gentle",
+        "Reserved",
+        "Loyal"
+      ],
+      "lifespanMin": 10,
+      "lifespanMax": 20,
+      "weightMin": 3.0,
+      "weightMax": 5.5,
+      "energy": 3,
+      "affection": 4,
+      "grooming": 2,
+      "summary": "A quiet observer with a dense silver-tipped blue coat and vivid green eyes.",
+      "history": "Tradition associates the Russian Blue with northern Russia and the port of Arkhangelsk. The breed was refined through European cat fancy, and postwar breeding helped rebuild its numbers. It is a distinct breed rather than a label for every gray cat.",
+      "care": "Brush or comb once or twice weekly. Provide predictable routines, quiet resting places, and games that reward curiosity.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/russian-blue/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/russian-blue.jpg",
+          "alt": "Russian Blue photograph",
+          "credit": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 · CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Russian_Blue_AB.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Russian_Blue_AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Russian Blue AB.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "norwegian-forest",
+      "name": "Norwegian Forest Cat",
+      "countryCode": "NO",
+      "classification": "Native",
+      "size": "Large",
+      "coat": "Long",
+      "colors": [
+        "Brown",
+        "White",
+        "Black",
+        "Red",
+        "Silver"
+      ],
+      "temperament": [
+        "Gentle",
+        "Independent",
+        "Playful"
+      ],
+      "lifespanMin": 13,
+      "lifespanMax": 16,
+      "weightMin": 3.6,
+      "weightMax": 8.2,
+      "energy": 4,
+      "affection": 4,
+      "grooming": 4,
+      "summary": "A sure-footed climber with a full ruff, bushy tail, and coat shaped by northern winters.",
+      "history": "The Norwegian Forest Cat descends from cats long associated with Norway. Its protective coat and strong build reflect that background, while modern standards preserve a recognizable pedigree type. Stories connecting it to myth and Viking voyages should be read as cultural associations.",
+      "care": "Comb regularly and more during seasonal shedding. Offer sturdy high places and daily play, with quiet companionship on the cat's terms.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/norwegian-forest/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/norwegian-forest.jpg",
+          "alt": "Norwegian Forest Cat photograph",
+          "credit": "Durator · Public domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Norsk_Skogkatt.jpg",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "author": "Durator",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Norsk_Skogkatt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Norsk Skogkatt.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "chartreux",
+      "name": "Chartreux",
+      "countryCode": "FR",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Blue"
+      ],
+      "temperament": [
+        "Gentle",
+        "Quiet",
+        "Loyal"
+      ],
+      "lifespanMin": 8,
+      "lifespanMax": 13,
+      "weightMin": 3.0,
+      "weightMax": 7.0,
+      "energy": 3,
+      "affection": 4,
+      "grooming": 2,
+      "summary": "A sturdy French cat with a woolly blue coat and copper-to-gold eyes.",
+      "history": "Blue cats appear in historical French accounts, and the modern Chartreux was developed and preserved through French breeding programs. Monastery stories are part of its folklore, not a fully documented origin. Its dense coat and muscular body distinguish it from other blue breeds.",
+      "care": "Comb the thick coat regularly without overworking it. Add daily play and puzzle toys, and monitor food portions with your veterinarian.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/chartreux/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/chartreux.jpg",
+          "alt": "Chartreux photograph",
+          "credit": "Jean-Pol GRANDMONT · CC BY 2.5",
+          "url": "https://commons.wikimedia.org/wiki/File:Chartreux_JPG01.jpg",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "author": "Jean-Pol GRANDMONT",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Chartreux_JPG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Chartreux JPG01.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "birman",
+      "name": "Birman",
+      "countryCode": "FR",
+      "classification": "Selectively developed",
+      "size": "Large",
+      "coat": "Medium",
+      "colors": [
+        "Seal point",
+        "Blue point",
+        "Chocolate point",
+        "Lilac point"
+      ],
+      "temperament": [
+        "Gentle",
+        "Affectionate",
+        "Sociable"
+      ],
+      "lifespanMin": 9,
+      "lifespanMax": 15,
+      "weightMin": 3.5,
+      "weightMax": 6.0,
+      "energy": 3,
+      "affection": 5,
+      "grooming": 3,
+      "summary": "Blue-eyed and color-pointed, with the distinctive white feet known as gloves.",
+      "history": "Often called the Sacred Cat of Burma, the Birman is surrounded by temple legends. Its documented modern development took place in France, which is used for this map entry. The long coat, blue eyes, and carefully defined white gloves form its familiar appearance.",
+      "care": "Comb the silky coat several times a week and check for tangles. Provide companionship and gentle interactive play.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/birman/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/birman.jpg",
+          "alt": "Seal-point Birman cat Strofe",
+          "credit": "Kristin Kokkersvold · Copyrighted free use",
+          "url": "https://commons.wikimedia.org/wiki/File:Birmanstrofe.jpg",
+          "license": "Copyrighted free use",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Birmanstrofe.jpg#Licensing",
+          "author": "Kristin Kokkersvold",
+          "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Birmanstrofe.jpg/330px-Birmanstrofe.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+          "originalFilename": "Birmanstrofe.jpg",
+          "changes": "Converted to JPEG and responsively cropped for display."
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "burmese",
+      "name": "Burmese",
+      "countryCode": "MM",
+      "classification": "Selectively developed",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Sable",
+        "Blue",
+        "Chocolate",
+        "Lilac"
+      ],
+      "temperament": [
+        "Affectionate",
+        "Sociable",
+        "Playful"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 18,
+      "weightMin": 3.0,
+      "weightMax": 6.0,
+      "energy": 4,
+      "affection": 5,
+      "grooming": 1,
+      "summary": "A compact, muscular companion with a glossy coat and an enthusiastic interest in people.",
+      "history": "Modern Burmese breeding is linked to Wong Mau, a cat brought from Burma to the United States in 1930. American and European breeding paths later produced differences in type and accepted colors. The map marks ancestral association rather than every development location.",
+      "care": "Gently groom the short coat weekly. Include daily play and social time, with a predictable routine and safe places to rest.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/burmese/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/burmese.jpg",
+          "alt": "Burmese cat photograph",
+          "credit": "Heikkisiltala · CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:British_burmese_-_Andel_Alois_at_Cat_show.JPG",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Heikkisiltala",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "British_burmese_-_Andel_Alois_at_Cat_show.JPG"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "egyptian-mau",
+      "name": "Egyptian Mau",
+      "countryCode": "EG",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Silver",
+        "Bronze",
+        "Smoke"
+      ],
+      "temperament": [
+        "Loyal",
+        "Reserved",
+        "Playful"
+      ],
+      "lifespanMin": 10,
+      "lifespanMax": 15,
+      "weightMin": 2.7,
+      "weightMax": 6.0,
+      "energy": 5,
+      "affection": 4,
+      "grooming": 1,
+      "summary": "A naturally spotted athlete with green eyes and a graceful, alert stance.",
+      "history": "The Egyptian Mau carries a historical Egyptian association, while the modern pedigree population was established through breeding in Europe and North America. Claims of an unbroken pedigree from ancient Egyptian cats cannot be assumed from appearance alone.",
+      "care": "Brush gently each week and offer running, climbing, and hunting-style games. Use gradual introductions and provide quiet retreats.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/egyptian-mau/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/egyptian-mau.jpg",
+          "alt": "Egyptian Mau photograph",
+          "credit": "Achet Aton · CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:RoyalNefertt_Serket_of_AchetAton.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Achet Aton",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/RoyalNefertt_Serket_of_AchetAton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "RoyalNefertt_Serket_of_AchetAton.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "japanese-bobtail",
+      "name": "Japanese Bobtail",
+      "countryCode": "JP",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "White",
+        "Black and white",
+        "Red and white",
+        "Calico"
+      ],
+      "temperament": [
+        "Playful",
+        "Vocal",
+        "Sociable"
+      ],
+      "lifespanMin": 9,
+      "lifespanMax": 13,
+      "weightMin": 2.5,
+      "weightMax": 4.5,
+      "energy": 5,
+      "affection": 5,
+      "grooming": 2,
+      "summary": "An expressive, energetic companion with a naturally short tail unique to each cat.",
+      "history": "Bobtailed cats have a long presence in Japanese art and culture. The modern Japanese Bobtail is recognized in shorthaired and longhaired varieties; this entry shows the shorthaired type. The three-color mi-ke pattern is well known, but many colors occur.",
+      "care": "Groom regularly and handle the short tail gently. Provide active games, climbing opportunities, and daily social interaction.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/japanese-bobtail/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/japanese-bobtail.jpg",
+          "alt": "Japanese Bobtail photograph",
+          "credit": "ようてい · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:JapaneseBobtailBlueEyedMi-ke.JPG",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "ようてい",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/JapaneseBobtailBlueEyedMi-ke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "JapaneseBobtailBlueEyedMi-ke.JPG"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "singapura",
+      "name": "Singapura",
+      "countryCode": "SG",
+      "classification": "Selectively developed",
+      "size": "Small",
+      "coat": "Short",
+      "colors": [
+        "Sepia"
+      ],
+      "temperament": [
+        "Curious",
+        "Playful",
+        "Affectionate"
+      ],
+      "lifespanMin": 11,
+      "lifespanMax": 18,
+      "weightMin": 1.8,
+      "weightMax": 3.6,
+      "energy": 5,
+      "affection": 5,
+      "grooming": 1,
+      "summary": "A small, bright-eyed cat with a finely ticked sepia coat and an outsized curiosity.",
+      "history": "The Singapura is named for Singapore, while its modern pedigree population was established in the United States. Accounts of the foundation cats' movements and origins have been disputed. The Singapore marker represents the breed's named association, not a resolved genetic origin.",
+      "care": "Gently brush the short coat and provide safe high perches. These active cats benefit from regular play and attention.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/singapura/",
+        "https://en.wikipedia.org/wiki/Singapura_cat"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/singapura.jpg",
+          "alt": "Singapura cat photograph",
+          "credit": "Straits Singapuras · CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Singapura_Cats.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Straits Singapuras",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Singapura_Cats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Singapura_Cats.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "sphynx",
+      "name": "Sphynx",
+      "countryCode": "CA",
+      "classification": "Selectively developed",
+      "size": "Medium",
+      "coat": "Hairless",
+      "colors": [
+        "White",
+        "Black",
+        "Blue",
+        "Pink"
+      ],
+      "temperament": [
+        "Affectionate",
+        "Sociable",
+        "Playful"
+      ],
+      "lifespanMin": 7,
+      "lifespanMax": 15,
+      "weightMin": 2.7,
+      "weightMax": 5.4,
+      "energy": 4,
+      "affection": 5,
+      "grooming": 4,
+      "summary": "Warm, curious, and expressive, with fine down rather than a conventional fur coat.",
+      "history": "Hairless cats have appeared in several places. A hairless kitten born in Ontario in 1966 is an early landmark, while later Canadian and American cats contributed to modern breeding lines. The Sphynx is a deliberately developed breed, not an ancient Egyptian cat.",
+      "care": "Ask your veterinarian about an individual skin and ear-cleaning routine. Provide warmth, prevent sunburn, and offer daily activity and companionship.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/sphynx/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/sphynx.jpg",
+          "alt": "Sphynx cat photograph",
+          "credit": "Dmitry Makeev · CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Dmitry Makeev",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sphynx_-_cat._img_031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Sphynx_-_cat._img_031.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "australian-mist",
+      "name": "Australian Mist",
+      "countryCode": "AU",
+      "classification": "Selectively developed",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "Brown",
+        "Blue",
+        "Chocolate",
+        "Lilac",
+        "Gold",
+        "Peach"
+      ],
+      "temperament": [
+        "Affectionate",
+        "Gentle",
+        "Sociable"
+      ],
+      "lifespanMin": 15,
+      "lifespanMax": 18,
+      "weightMin": 3.0,
+      "weightMax": 6.0,
+      "energy": 3,
+      "affection": 5,
+      "grooming": 1,
+      "summary": "A sociable Australian companion with soft spots or marbling beneath a misted-looking coat.",
+      "history": "Developed in Australia by Truda Straede, this breed drew on Burmese, Abyssinian, and domestic-cat ancestry. Initially called the Spotted Mist, its name changed as marbled patterns were accepted. Companion temperament was an important breeding aim.",
+      "care": "Brush the short coat occasionally, offer daily play, and provide plenty of company. A stimulating indoor environment helps meet activity needs.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/australian-mist/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/australian-mist.jpg",
+          "alt": "Australian Mist photograph",
+          "credit": "Regis2007 · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Australian_Mist.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Regis2007",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Australian_Mist.jpg",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Australian Mist.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    },
+    {
+      "id": "aegean",
+      "name": "Aegean Cat",
+      "countryCode": "GR",
+      "classification": "Landrace",
+      "size": "Medium",
+      "coat": "Medium",
+      "colors": [
+        "White",
+        "Black and white",
+        "Red and white",
+        "Calico"
+      ],
+      "temperament": [
+        "Curious",
+        "Active",
+        "Sociable"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 16,
+      "weightMin": 3.0,
+      "weightMax": 5.0,
+      "energy": 4,
+      "affection": 4,
+      "grooming": 2,
+      "summary": "A regional island-cat population associated with the villages and harbors of the Aegean.",
+      "history": "Aegean cats are a naturally occurring landrace associated with the Cyclades and nearby coastal areas. This entry represents a regional population rather than a universally recognized pedigree breed. Appearance and behavior vary widely; not every cat photographed in Greece is an Aegean pedigree.",
+      "care": "Adapt grooming to the individual coat. Provide a safe home, play, clean water, and routine veterinary care. Individual history matters more than a breed label.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aegean_cat"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/aegean.jpg",
+          "alt": "Aegean cat photograph",
+          "credit": "Barc0de · CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Aegean_cat.jpg",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "author": "Barc0de",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Aegean_cat.jpg",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Aegean cat.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data. Lifespan and weight values are broad domestic-cat illustrations, not validated population-specific statistics."
+    },
+    {
+      "id": "cyprus",
+      "name": "Cyprus Cat",
+      "countryCode": "CY",
+      "classification": "Landrace",
+      "size": "Medium",
+      "coat": "Medium",
+      "colors": [
+        "Brown",
+        "White",
+        "Black",
+        "Calico"
+      ],
+      "temperament": [
+        "Curious",
+        "Active",
+        "Independent"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 16,
+      "weightMin": 3.0,
+      "weightMax": 6.0,
+      "energy": 4,
+      "affection": 3,
+      "grooming": 2,
+      "summary": "An island population with varied coats and a long connection to life around the eastern Mediterranean.",
+      "history": "Cyprus cats are a local domestic-cat population. The pedigreed Aphrodite was developed from selected island cats, but the two labels should not be treated as interchangeable. This entry describes the landrace and makes no pedigree-recognition claim.",
+      "care": "Choose grooming and enrichment to suit the individual cat. Local rescue history, health, age, and socialization are more informative than a broad population label.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [],
+      "sources": [
+        "https://www.worldcatcongress.org/wp/cat_breed_comp_aphlh.php",
+        "https://en.wikipedia.org/wiki/Cyprus_cat"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/cyprus.jpg",
+          "alt": "Cyprus cat photograph",
+          "credit": "Riannacone · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:CyprusShorthair.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Riannacone",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/CyprusShorthair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "CyprusShorthair.jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data. Lifespan and weight values are broad domestic-cat illustrations, not validated population-specific statistics."
+    },
+    {
+      "id": "arabian-mau",
+      "name": "Arabian Mau",
+      "countryCode": "AE",
+      "classification": "Native",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "White",
+        "Black",
+        "Black and white",
+        "Brown tabby",
+        "Gray and white"
+      ],
+      "temperament": [
+        "Active",
+        "Curious",
+        "Independent"
+      ],
+      "lifespanMin": 12,
+      "lifespanMax": 16,
+      "weightMin": 3.0,
+      "weightMax": 6.0,
+      "energy": 5,
+      "affection": 3,
+      "grooming": 1,
+      "summary": "A long-legged, short-coated cat developed from local Arabian Peninsula populations.",
+      "history": "The Arabian Mau grew from regional shorthaired cat populations and has a World Cat Federation standard. The United Arab Emirates serves as a map anchor for a much wider Arabian Peninsula association. Regional origin does not make every local street cat a registered Arabian Mau.",
+      "care": "Provide daily play and climbing opportunities, a comfortable indoor environment, and gentle grooming. Heat adaptation is not protection from dangerous temperatures.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "WCF"
+      ],
+      "sources": [
+        "https://wcf.de/pdf-en/breed/ARM_en_2010-01-01.pdf",
+        "https://wcf.de/pdf-de/WCF-EMS_DE.pdf"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/arabian-mau.jpg",
+          "alt": "Arabian Mau photograph",
+          "credit": "SolnishkoA · CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Arabian_Mau_Kitten_(cropped).jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "SolnishkoA",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Arabian_Mau_Kitten_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Arabian Mau Kitten (cropped).jpg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data. Lifespan and weight values are broad domestic-cat illustrations, not validated population-specific statistics."
+    },
+    {
+      "id": "devon-rex",
+      "name": "Devon Rex",
+      "countryCode": "GB",
+      "classification": "Selectively developed",
+      "size": "Medium",
+      "coat": "Short",
+      "colors": [
+        "White",
+        "Black",
+        "Blue",
+        "Cream",
+        "Tabby"
+      ],
+      "temperament": [
+        "Playful",
+        "Sociable",
+        "Curious"
+      ],
+      "lifespanMin": 14,
+      "lifespanMax": 17,
+      "weightMin": 2.3,
+      "weightMax": 4.1,
+      "energy": 5,
+      "affection": 5,
+      "grooming": 2,
+      "summary": "An elfin-looking companion with oversized ears and a short, softly waving coat.",
+      "history": "The Devon Rex developed from a curly-coated cat found in Devon, England, around 1960. Its coat mutation differs from the Cornish Rex's. Selective breeding preserved the characteristic waves, large ears, and lively expression.",
+      "care": "Handle the fine coat gently rather than brushing vigorously. Provide warmth, social time, and varied play; ask your veterinarian about skin and ear care.",
+      "health": "Discuss individual care and screening with your veterinarian.",
+      "recognition": [
+        "TICA"
+      ],
+      "sources": [
+        "https://tica.org/breed/devon-rex/"
+      ],
+      "images": [
+        {
+          "src": "/assets/cats/devon-rex.jpg",
+          "alt": "Devon Rex photograph",
+          "credit": "Anna Belial · CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Devon_Rex_Cassini.jpeg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Anna Belial",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Devon_Rex_Cassini.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+          "originalFilename": "Devon Rex Cassini.jpeg"
+        }
+      ],
+      "dataNote": "Approximate adult ranges; individual cats vary. Trait scores are editorial guides on a 1–5 scale, not measured clinical data."
+    }
+  ],
+  "metadata": {
+    "title": "FELIS educational starter collection",
+    "version": 1,
+    "reviewedOn": "2026-11-24",
+    "scope": "24 selected breeds and regional populations; not an exhaustive global registry.",
+    "classificationNote": "Native, Landrace, and Selectively developed are editorial discovery categories; all pedigreed breeds involve human selection.",
+    "originNote": "One map anchor per entry summarizes a historical association or development location. Origins can span countries or be debated.",
+    "rangeNote": "Lifespan and adult weight ranges are approximate educational guides, not guarantees; see SOURCES.md for interpretation."
+  }
+}

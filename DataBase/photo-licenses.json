@@ -1,0 +1,362 @@
+{
+  "maine-coon": [
+    {
+      "src": "/assets/cats/maine-coon.jpg",
+      "alt": "Maine Coon photograph",
+      "credit": "CupcakePerson13 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Maine_coon_cat.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "CupcakePerson13",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Maine_coon_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Maine coon cat.jpg"
+    },
+    {
+      "src": "/assets/cats/maine-coon-1.jpg",
+      "alt": "Maine Coon photograph",
+      "credit": "Nickolas Titkov from Moscow, Russian Federation · CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MCO_Murmurcat_Lukas_Hofer_(13997450237).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Nickolas Titkov from Moscow, Russian Federation",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/MCO_Murmurcat_Lukas_Hofer_%2813997450237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "MCO Murmurcat Lukas Hofer (13997450237).jpg"
+    }
+  ],
+  "siamese": [
+    {
+      "src": "/assets/cats/siamese.jpg",
+      "alt": "Siamese cat photograph",
+      "credit": "Meekahoo · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Meekahoo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Siamese_cat_Vaillante.JPG"
+    }
+  ],
+  "british-shorthair": [
+    {
+      "src": "/assets/cats/british-shorthair.jpg",
+      "alt": "British Shorthair photograph",
+      "credit": "Alexas_Fotos · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:British_shorthair_cat-3113513.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Alexas_Fotos",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/British_shorthair_cat-3113513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "British shorthair cat-3113513.jpg"
+    },
+    {
+      "src": "/assets/cats/british-shorthair-1.jpg",
+      "alt": "British Shorthair photograph",
+      "credit": "Nicole-Koehler · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:British-shorthair.png",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Nicole-Koehler",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/British-shorthair.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "British-shorthair.png"
+    }
+  ],
+  "ragdoll": [
+    {
+      "src": "/assets/cats/ragdoll.jpg",
+      "alt": "Ragdoll photograph",
+      "credit": "Simone Johnsson · CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Simone Johnsson",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ragdoll_from_Gatil_Ragbelas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Ragdoll_from_Gatil_Ragbelas.jpg"
+    }
+  ],
+  "burmese": [
+    {
+      "src": "/assets/cats/burmese.jpg",
+      "alt": "Burmese cat photograph",
+      "credit": "Heikkisiltala · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:British_burmese_-_Andel_Alois_at_Cat_show.JPG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Heikkisiltala",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "British_burmese_-_Andel_Alois_at_Cat_show.JPG"
+    }
+  ],
+  "egyptian-mau": [
+    {
+      "src": "/assets/cats/egyptian-mau.jpg",
+      "alt": "Egyptian Mau photograph",
+      "credit": "Achet Aton · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:RoyalNefertt_Serket_of_AchetAton.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Achet Aton",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/RoyalNefertt_Serket_of_AchetAton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "RoyalNefertt_Serket_of_AchetAton.jpg"
+    }
+  ],
+  "japanese-bobtail": [
+    {
+      "src": "/assets/cats/japanese-bobtail.jpg",
+      "alt": "Japanese Bobtail photograph",
+      "credit": "ようてい · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:JapaneseBobtailBlueEyedMi-ke.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "ようてい",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/JapaneseBobtailBlueEyedMi-ke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "JapaneseBobtailBlueEyedMi-ke.JPG"
+    }
+  ],
+  "singapura": [
+    {
+      "src": "/assets/cats/singapura.jpg",
+      "alt": "Singapura cat photograph",
+      "credit": "Straits Singapuras · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Singapura_Cats.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Straits Singapuras",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Singapura_Cats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Singapura_Cats.jpg"
+    }
+  ],
+  "sphynx": [
+    {
+      "src": "/assets/cats/sphynx.jpg",
+      "alt": "Sphynx cat photograph",
+      "credit": "Dmitry Makeev · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Dmitry Makeev",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sphynx_-_cat._img_031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Sphynx_-_cat._img_031.jpg"
+    }
+  ],
+  "persian": [
+    {
+      "src": "/assets/cats/persian.jpg",
+      "alt": "Persian cat photograph",
+      "credit": "Ramair350 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tortishell_Persian_Cat.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Ramair350",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tortishell_Persian_Cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Tortishell Persian Cat.jpg"
+    }
+  ],
+  "australian-mist": [
+    {
+      "src": "/assets/cats/australian-mist.jpg",
+      "alt": "Australian Mist photograph",
+      "credit": "Regis2007 · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Australian_Mist.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Regis2007",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Australian_Mist.jpg",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Australian Mist.jpg"
+    }
+  ],
+  "aegean": [
+    {
+      "src": "/assets/cats/aegean.jpg",
+      "alt": "Aegean cat photograph",
+      "credit": "Barc0de · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aegean_cat.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "author": "Barc0de",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Aegean_cat.jpg",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Aegean cat.jpg"
+    }
+  ],
+  "bengal": [
+    {
+      "src": "/assets/cats/bengal.jpg",
+      "alt": "Bengal cat photograph",
+      "credit": "Cybje · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Bengal_cat.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Cybje",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/A_Bengal_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "A Bengal cat.jpg"
+    }
+  ],
+  "turkish-angora": [
+    {
+      "src": "/assets/cats/turkish-angora.jpg",
+      "alt": "Turkish Angora photograph",
+      "credit": "Pablo1964 at Dutch Wikipedia · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Turkse_angora.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Pablo1964 at Dutch Wikipedia",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Turkse_angora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Turkse angora.jpg"
+    }
+  ],
+  "turkish-van": [
+    {
+      "src": "/assets/cats/turkish-van.jpg",
+      "alt": "Turkish Van photograph",
+      "credit": "Photo (c)2007 Helen Filatova · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Turkish_Van.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Photo (c)2007 Helen Filatova",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Turkish_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Turkish Van.jpg"
+    }
+  ],
+  "korat": [
+    {
+      "src": "/assets/cats/korat.jpg",
+      "alt": "Korat photograph",
+      "credit": "Goele · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Korat.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Goele",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Korat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Korat.jpg"
+    }
+  ],
+  "norwegian-forest": [
+    {
+      "src": "/assets/cats/norwegian-forest.jpg",
+      "alt": "Norwegian Forest Cat photograph",
+      "credit": "Durator · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Norsk_Skogkatt.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Durator",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Norsk_Skogkatt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Norsk Skogkatt.jpg"
+    }
+  ],
+  "chartreux": [
+    {
+      "src": "/assets/cats/chartreux.jpg",
+      "alt": "Chartreux photograph",
+      "credit": "Jean-Pol GRANDMONT · CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Chartreux_JPG01.jpg",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "author": "Jean-Pol GRANDMONT",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Chartreux_JPG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Chartreux JPG01.jpg"
+    }
+  ],
+  "cyprus": [
+    {
+      "src": "/assets/cats/cyprus.jpg",
+      "alt": "Cyprus cat photograph",
+      "credit": "Riannacone · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:CyprusShorthair.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Riannacone",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/CyprusShorthair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "CyprusShorthair.jpg"
+    }
+  ],
+  "siberian": [
+    {
+      "src": "/assets/cats/siberian.jpg",
+      "alt": "Siberian cat photograph",
+      "credit": "Green Yoshi · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Siberian_Forest_Cat_in_Sweden.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Green Yoshi",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Siberian_Forest_Cat_in_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Siberian Forest Cat in Sweden.jpg"
+    }
+  ],
+  "russian-blue": [
+    {
+      "src": "/assets/cats/russian-blue.jpg",
+      "alt": "Russian Blue photograph",
+      "credit": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Russian_Blue_AB.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Russian_Blue_AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Russian Blue AB.jpg"
+    }
+  ],
+  "arabian-mau": [
+    {
+      "src": "/assets/cats/arabian-mau.jpg",
+      "alt": "Arabian Mau photograph",
+      "credit": "SolnishkoA · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Arabian_Mau_Kitten_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "SolnishkoA",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Arabian_Mau_Kitten_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Arabian Mau Kitten (cropped).jpg"
+    }
+  ],
+  "devon-rex": [
+    {
+      "src": "/assets/cats/devon-rex.jpg",
+      "alt": "Devon Rex photograph",
+      "credit": "Anna Belial · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Devon_Rex_Cassini.jpeg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Anna Belial",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Devon_Rex_Cassini.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "changes": "Resized and converted to JPEG. Displayed with responsive cropping.",
+      "originalFilename": "Devon Rex Cassini.jpeg"
+    }
+  ],
+  "birman": [
+    {
+      "src": "/assets/cats/birman.jpg",
+      "alt": "Seal-point Birman cat Strofe",
+      "credit": "Kristin Kokkersvold · Copyrighted free use",
+      "url": "https://commons.wikimedia.org/wiki/File:Birmanstrofe.jpg",
+      "license": "Copyrighted free use",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Birmanstrofe.jpg#Licensing",
+      "author": "Kristin Kokkersvold",
+      "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Birmanstrofe.jpg/330px-Birmanstrofe.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+      "originalFilename": "Birmanstrofe.jpg",
+      "changes": "Converted to JPEG and responsively cropped for display."
+    }
+  ]
+}
