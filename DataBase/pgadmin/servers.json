@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "FELIS PostgreSQL",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "felis",
+      "Username": "felis",
+      "SSLMode": "prefer"
+    }
+  }
+}
